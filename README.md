@@ -1,6 +1,12 @@
 # Hi, I'm Ifthiyaz 👋
 
-I'm an AI and data analytics leader and IT manager in Dubai. I build AI agents and automation, and I care about making AI tools work well with Arabic content.
+**Artificial Intelligence Engineer | Generative AI | AI Agents | LLMs | Machine Learning | AI, Data & Technology Consultant | Data Engineering | Python | RAG | ML**
+
+I'm an AI engineer in Dubai. I build AI agents, RAG systems and automation, and I care about making AI tools work well with Arabic content.
+
+## Open source
+
+- **[Docling](https://github.com/docling-project/docling/pull/6207):** proposed a command-line option for reading text files saved in older Arabic and other encodings. In review.
 
 ## Featured projects
 
@@ -12,6 +18,6 @@ I'm an AI and data analytics leader and IT manager in Dubai. I build AI agents a
 
 - [Building FinAdvise with LangGraph and LLMs](https://medium.com/@Ifthiyaz_Ahamed/building-finadvise-an-ai-powered-personal-finance-assistant-using-langgraph-llms-3bacc92b379c)
 
-## Contact
+## Connect
 
-[LinkedIn](https://www.linkedin.com/in/ifthiyazahamed) · [Website](https://ifthiyaz.com) · [Medium](https://medium.com/@Ifthiyaz_Ahamed)
+[LinkedIn](https://www.linkedin.com/in/ifthiyazahamed) · [Kaggle](https://www.kaggle.com/ifthiyazahamed) · [Website](https://ifthiyaz.com) · [Medium](https://medium.com/@Ifthiyaz_Ahamed)

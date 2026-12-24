@@ -5,7 +5,7 @@ I'm an AI and data analytics leader and IT manager in Dubai. I build AI agents a
 ## Featured projects
 
 - **[FinAdvise](https://github.com/Ifthiyaz/FinAdviser-ai-agents):** a LangGraph finance assistant that tracks spending and asks for confirmation before high-risk topics. Python, LangGraph, Streamlit.
-- **[SMS spam classifier](https://github.com/Ifthiyaz/Spam-Classification-using-NLP):** text cleaning, TF-IDF and Naive Bayes on 5,169 unique messages. Python, scikit-learn, NLTK.
+- **[SMS spam classifier](https://github.com/Ifthiyaz/Spam-Classification-using-NLP):** catches 92% of spam in a test on 1,020 unseen messages. Python, scikit-learn, TF-IDF.
 - **[Power BI sales and profit demo](https://github.com/Ifthiyaz/Sales-and-Profit-Demo-for-Sample-Company-With-Power-BI):** an interactive report built on sample company data.
 
 ## Writing
